@@ -42,6 +42,8 @@ def map_reader(f_loc):
             ys-=1
     if not matrix:
         raise FileNotFoundError
+    if len({len(row) for row in matrix})>1:
+        raise ValueError("The map's outer boundary is not rectangular in shape. Please make a valid map that has a single rectangular border(spaces for tunnels are allowed).")
     if yg==xg==None or ys==xs==None:
         raise ValueError('You have not chosen a proper start and a goal point, please try again.')
 
@@ -213,8 +215,7 @@ def reveal_path(maze,screen,x_offset,y_offset,cell_dim):
         b=path[num+1]
         if abs(a[1]-b[1]) + abs(a[0]-b[0])==1:          #since tunnels wont have this, and this is to prevent path line from going across the map
             pg.draw.line(screen,(202,176,40), (a[1] * cell_dim+x_offset, a[0]  * cell_dim+ y_offset), 
-                        (b[1] * cell_dim+x_offset, b[0] * cell_dim+ y_offset), 1)
-        
+                        (b[1] * cell_dim+x_offset, b[0] * cell_dim+ y_offset), 1)        
 
 def draw_victory_screen(screen,message,esc,retry,vfont):
     W=screen.get_width()
@@ -293,7 +294,6 @@ def main():
         except ValueError as ve:
             print(ve)
     window_run(maze)
-
 #endregion
 
 if __name__=='__main__':
