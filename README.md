@@ -31,6 +31,7 @@ Making a map:
 - `S` = start
 - `G` = goal
 - space = empty path
+- While designing a custom map, please make the entire map in the shape of a Recatngle/square of the same size. Several differently sized rectangular shapes like flasks will not be processed by map_reader.
 
 Sample map.txt:
 
