@@ -19,6 +19,7 @@ python project.py
 ```
 
 Then type the name of a map file, like `map.txt`, or make your own in notepad.
+**You will need to left click on the window once the pygame window appears to actually select the pygame window and pass inputs into it from then onwards.**
 
 Controls:
 - WASD / Arrow keys: move
