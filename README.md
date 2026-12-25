@@ -1,5 +1,11 @@
 # Maze Solving Game
 
+**Chaitanya Shukla** · Registration number: 26BDS0119
+
+A maze game in Python. You load a maze from a text file and walk to the goal in as few steps as possible. The game finds the shortest path with Breadth First Search, compares your steps with it, and can show it to you. Open edges are tunnels, like in Pac-Man.
+
+**Tools:** Python, pygame-ce, pytest
+
 My second big self-made CSE project, and also my final project for Harvard's CS50P.
 
 <img width="1279" height="799" alt="gameplay" src="https://github.com/user-attachments/assets/1d604ff6-4f1d-473d-89ae-267b55ef010d" />
@@ -32,7 +38,7 @@ Making a map:
 - `S` = start
 - `G` = goal
 - space = empty path
-- While designing a custom map, please make the entire map in the shape of a Recatngle/square of the same size. Several differently sized rectangular shapes like flasks will not be processed by map_reader.
+- While designing a custom map, please make the entire map in the shape of a Rectangle/square of the same size. Several differently sized rectangular shapes like flasks will not be processed by map_reader.
 
 Sample map.txt:
 
@@ -109,7 +115,7 @@ Tests cover map_reader, get_neighbours and BFS, since the rest is pygame stuff t
 - `test_project.py`: tests
 - `map.txt`: my sample map with a tunnel
 - `map2.txt`: a bigger extra map with side tunnels
-- `requirements.txt`: pygame-ce
+- `requirements.txt`: pygame-ce, pytest
 
 ## Planned next
 
